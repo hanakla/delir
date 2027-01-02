@@ -237,8 +237,8 @@ importers:
         specifier: ^2.1.0
         version: 2.1.0
       cborg:
-        specifier: ^7.0.1
-        version: 7.0.1
+        specifier: ^7.0.2
+        version: 7.0.2
       mediabunny:
         specifier: ^1.66.8
         version: 1.66.8
@@ -2100,8 +2100,8 @@ packages:
   caniuse-lite@1.0.30001835:
     resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
-  cborg@7.0.1:
-    resolution: {integrity: sha512-R4sMyRyL6ks4QsQBE4KD+NJFavdZO6zGLxJKxZuodUbzdv6PY492rUSMS8nMobEByDqS+geDCNGIGbaWvHEK3A==}
+  cborg@7.0.2:
+    resolution: {integrity: sha512-DGaniEi0WBXo7taw+OMuSTYKeXTOSQ9a0L1q6TXgqjc8XGMmYai0o2bKnpQCI2/XYTyCAh3jk36JYAEfurr31A==}
     hasBin: true
 
   chai@6.3.0:
@@ -4976,7 +4976,7 @@ snapshots:
 
   caniuse-lite@1.0.30001835: {}
 
-  cborg@7.0.1: {}
+  cborg@7.0.2: {}
 
   chai@6.3.0: {}
 
